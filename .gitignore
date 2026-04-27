@@ -1,0 +1,14 @@
+# Environment files
+.env
+
+# Foundry files
+out/
+cache/
+broadcast/
+
+# IDE files
+.vscode/
+.DS_Store
+
+# Node modules
+node_modules/
